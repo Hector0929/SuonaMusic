@@ -1,0 +1,1275 @@
+{
+  "id": "nothing-gonna-change-my-love",
+  "title": "Nothing's Gonna Change My Love For You",
+  "artist": "Glenn Medeiros",
+  "audioSrc": "/songs/nothing-gonna-change-my-love.mp3",
+  "bpm": 69,
+  "difficulty": 3,
+  "notes": [
+    {
+      "startTime": 3496,
+      "duration": 241,
+      "targetPitch": 72
+    },
+    {
+      "startTime": 3737,
+      "duration": 332,
+      "targetPitch": 73
+    },
+    {
+      "startTime": 4212,
+      "duration": 763,
+      "targetPitch": 65
+    },
+    {
+      "startTime": 5049,
+      "duration": 895,
+      "targetPitch": 65
+    },
+    {
+      "startTime": 6087,
+      "duration": 911,
+      "targetPitch": 58
+    },
+    {
+      "startTime": 6984,
+      "duration": 842,
+      "targetPitch": 63
+    },
+    {
+      "startTime": 7832,
+      "duration": 402,
+      "targetPitch": 70
+    },
+    {
+      "startTime": 8264,
+      "duration": 214,
+      "targetPitch": 66
+    },
+    {
+      "startTime": 8491,
+      "duration": 649,
+      "targetPitch": 65
+    },
+    {
+      "startTime": 9139,
+      "duration": 426,
+      "targetPitch": 72
+    },
+    {
+      "startTime": 9565,
+      "duration": 413,
+      "targetPitch": 69
+    },
+    {
+      "startTime": 9995,
+      "duration": 232,
+      "targetPitch": 69
+    },
+    {
+      "startTime": 10239,
+      "duration": 1011,
+      "targetPitch": 70
+    },
+    {
+      "startTime": 11335,
+      "duration": 469,
+      "targetPitch": 70
+    },
+    {
+      "startTime": 11957,
+      "duration": 145,
+      "targetPitch": 73
+    },
+    {
+      "startTime": 12159,
+      "duration": 114,
+      "targetPitch": 75
+    },
+    {
+      "startTime": 12612,
+      "duration": 446,
+      "targetPitch": 75
+    },
+    {
+      "startTime": 13062,
+      "duration": 453,
+      "targetPitch": 70
+    },
+    {
+      "startTime": 13696,
+      "duration": 707,
+      "targetPitch": 66
+    },
+    {
+      "startTime": 14551,
+      "duration": 132,
+      "targetPitch": 73
+    },
+    {
+      "startTime": 14783,
+      "duration": 562,
+      "targetPitch": 68
+    },
+    {
+      "startTime": 15417,
+      "duration": 54,
+      "targetPitch": 68
+    },
+    {
+      "startTime": 15453,
+      "duration": 149,
+      "targetPitch": 73
+    },
+    {
+      "startTime": 15652,
+      "duration": 109,
+      "targetPitch": 75
+    },
+    {
+      "startTime": 16100,
+      "duration": 467,
+      "targetPitch": 75
+    },
+    {
+      "startTime": 16967,
+      "duration": 194,
+      "targetPitch": 72
+    },
+    {
+      "startTime": 17174,
+      "duration": 1920,
+      "targetPitch": 73
+    },
+    {
+      "startTime": 19130,
+      "duration": 217,
+      "targetPitch": 73
+    },
+    {
+      "startTime": 19348,
+      "duration": 199,
+      "targetPitch": 72
+    },
+    {
+      "startTime": 19565,
+      "duration": 178,
+      "targetPitch": 68
+    },
+    {
+      "startTime": 19783,
+      "duration": 194,
+      "targetPitch": 61
+    },
+    {
+      "startTime": 20000,
+      "duration": 223,
+      "targetPitch": 60
+    },
+    {
+      "startTime": 20217,
+      "duration": 375,
+      "targetPitch": 56
+    },
+    {
+      "startTime": 20652,
+      "duration": 74,
+      "targetPitch": 56
+    },
+    {
+      "startTime": 20882,
+      "duration": 3284,
+      "targetPitch": 56
+    },
+    {
+      "startTime": 24330,
+      "duration": 1721,
+      "targetPitch": 53
+    },
+    {
+      "startTime": 26072,
+      "duration": 1342,
+      "targetPitch": 65
+    },
+    {
+      "startTime": 27587,
+      "duration": 1801,
+      "targetPitch": 54
+    },
+    {
+      "startTime": 29542,
+      "duration": 1582,
+      "targetPitch": 53
+    },
+    {
+      "startTime": 31304,
+      "duration": 725,
+      "targetPitch": 63
+    },
+    {
+      "startTime": 32029,
+      "duration": 1033,
+      "targetPitch": 54
+    },
+    {
+      "startTime": 34610,
+      "duration": 1739,
+      "targetPitch": 61
+    },
+    {
+      "startTime": 37368,
+      "duration": 685,
+      "targetPitch": 68
+    },
+    {
+      "startTime": 38049,
+      "duration": 1082,
+      "targetPitch": 73
+    },
+    {
+      "startTime": 39562,
+      "duration": 272,
+      "targetPitch": 75
+    },
+    {
+      "startTime": 40014,
+      "duration": 1120,
+      "targetPitch": 72
+    },
+    {
+      "startTime": 41310,
+      "duration": 212,
+      "targetPitch": 65
+    },
+    {
+      "startTime": 41527,
+      "duration": 196,
+      "targetPitch": 63
+    },
+    {
+      "startTime": 41779,
+      "duration": 1264,
+      "targetPitch": 65
+    },
+    {
+      "startTime": 43056,
+      "duration": 1264,
+      "targetPitch": 61
+    },
+    {
+      "startTime": 44366,
+      "duration": 435,
+      "targetPitch": 61
+    },
+    {
+      "startTime": 45011,
+      "duration": 284,
+      "targetPitch": 58
+    },
+    {
+      "startTime": 46542,
+      "duration": 248,
+      "targetPitch": 70
+    },
+    {
+      "startTime": 46976,
+      "duration": 868,
+      "targetPitch": 61
+    },
+    {
+      "startTime": 47830,
+      "duration": 922,
+      "targetPitch": 68
+    },
+    {
+      "startTime": 49350,
+      "duration": 870,
+      "targetPitch": 73
+    },
+    {
+      "startTime": 50210,
+      "duration": 475,
+      "targetPitch": 68
+    },
+    {
+      "startTime": 50893,
+      "duration": 1281,
+      "targetPitch": 85
+    },
+    {
+      "startTime": 52178,
+      "duration": 2931,
+      "targetPitch": 73
+    },
+    {
+      "startTime": 55446,
+      "duration": 732,
+      "targetPitch": 73
+    },
+    {
+      "startTime": 56297,
+      "duration": 797,
+      "targetPitch": 73
+    },
+    {
+      "startTime": 57149,
+      "duration": 194,
+      "targetPitch": 70
+    },
+    {
+      "startTime": 57375,
+      "duration": 572,
+      "targetPitch": 68
+    },
+    {
+      "startTime": 58058,
+      "duration": 701,
+      "targetPitch": 65
+    },
+    {
+      "startTime": 58913,
+      "duration": 168,
+      "targetPitch": 65
+    },
+    {
+      "startTime": 59121,
+      "duration": 409,
+      "targetPitch": 66
+    },
+    {
+      "startTime": 59562,
+      "duration": 353,
+      "targetPitch": 66
+    },
+    {
+      "startTime": 59975,
+      "duration": 330,
+      "targetPitch": 70
+    },
+    {
+      "startTime": 60411,
+      "duration": 154,
+      "targetPitch": 70
+    },
+    {
+      "startTime": 60870,
+      "duration": 1382,
+      "targetPitch": 73
+    },
+    {
+      "startTime": 62393,
+      "duration": 161,
+      "targetPitch": 68
+    },
+    {
+      "startTime": 62596,
+      "duration": 1752,
+      "targetPitch": 75
+    },
+    {
+      "startTime": 64366,
+      "duration": 1361,
+      "targetPitch": 68
+    },
+    {
+      "startTime": 65889,
+      "duration": 138,
+      "targetPitch": 65
+    },
+    {
+      "startTime": 66087,
+      "duration": 1082,
+      "targetPitch": 70
+    },
+    {
+      "startTime": 67174,
+      "duration": 611,
+      "targetPitch": 60
+    },
+    {
+      "startTime": 67817,
+      "duration": 911,
+      "targetPitch": 63
+    },
+    {
+      "startTime": 68918,
+      "duration": 402,
+      "targetPitch": 63
+    },
+    {
+      "startTime": 69569,
+      "duration": 694,
+      "targetPitch": 66
+    },
+    {
+      "startTime": 70413,
+      "duration": 424,
+      "targetPitch": 60
+    },
+    {
+      "startTime": 70853,
+      "duration": 411,
+      "targetPitch": 63
+    },
+    {
+      "startTime": 71301,
+      "duration": 507,
+      "targetPitch": 61
+    },
+    {
+      "startTime": 71957,
+      "duration": 987,
+      "targetPitch": 61
+    },
+    {
+      "startTime": 73043,
+      "duration": 621,
+      "targetPitch": 65
+    },
+    {
+      "startTime": 73696,
+      "duration": 1000,
+      "targetPitch": 63
+    },
+    {
+      "startTime": 74777,
+      "duration": 1047,
+      "targetPitch": 61
+    },
+    {
+      "startTime": 76531,
+      "duration": 371,
+      "targetPitch": 61
+    },
+    {
+      "startTime": 76966,
+      "duration": 130,
+      "targetPitch": 60
+    },
+    {
+      "startTime": 77188,
+      "duration": 402,
+      "targetPitch": 61
+    },
+    {
+      "startTime": 77596,
+      "duration": 435,
+      "targetPitch": 63
+    },
+    {
+      "startTime": 78279,
+      "duration": 1361,
+      "targetPitch": 68
+    },
+    {
+      "startTime": 79803,
+      "duration": 138,
+      "targetPitch": 65
+    },
+    {
+      "startTime": 80000,
+      "duration": 1082,
+      "targetPitch": 70
+    },
+    {
+      "startTime": 81087,
+      "duration": 611,
+      "targetPitch": 60
+    },
+    {
+      "startTime": 81730,
+      "duration": 911,
+      "targetPitch": 63
+    },
+    {
+      "startTime": 82832,
+      "duration": 402,
+      "targetPitch": 63
+    },
+    {
+      "startTime": 83482,
+      "duration": 694,
+      "targetPitch": 66
+    },
+    {
+      "startTime": 84326,
+      "duration": 424,
+      "targetPitch": 60
+    },
+    {
+      "startTime": 84766,
+      "duration": 411,
+      "targetPitch": 63
+    },
+    {
+      "startTime": 85214,
+      "duration": 507,
+      "targetPitch": 61
+    },
+    {
+      "startTime": 85870,
+      "duration": 987,
+      "targetPitch": 61
+    },
+    {
+      "startTime": 86956,
+      "duration": 621,
+      "targetPitch": 65
+    },
+    {
+      "startTime": 87609,
+      "duration": 1000,
+      "targetPitch": 63
+    },
+    {
+      "startTime": 88674,
+      "duration": 1743,
+      "targetPitch": 54
+    },
+    {
+      "startTime": 90482,
+      "duration": 1685,
+      "targetPitch": 56
+    },
+    {
+      "startTime": 92149,
+      "duration": 1737,
+      "targetPitch": 68
+    },
+    {
+      "startTime": 93913,
+      "duration": 245,
+      "targetPitch": 73
+    },
+    {
+      "startTime": 94348,
+      "duration": 178,
+      "targetPitch": 68
+    },
+    {
+      "startTime": 94565,
+      "duration": 194,
+      "targetPitch": 61
+    },
+    {
+      "startTime": 94783,
+      "duration": 223,
+      "targetPitch": 60
+    },
+    {
+      "startTime": 95000,
+      "duration": 375,
+      "targetPitch": 56
+    },
+    {
+      "startTime": 95435,
+      "duration": 74,
+      "targetPitch": 56
+    },
+    {
+      "startTime": 95665,
+      "duration": 3284,
+      "targetPitch": 56
+    },
+    {
+      "startTime": 99112,
+      "duration": 1721,
+      "targetPitch": 53
+    },
+    {
+      "startTime": 100855,
+      "duration": 1342,
+      "targetPitch": 65
+    },
+    {
+      "startTime": 102370,
+      "duration": 1801,
+      "targetPitch": 54
+    },
+    {
+      "startTime": 104324,
+      "duration": 1582,
+      "targetPitch": 53
+    },
+    {
+      "startTime": 106087,
+      "duration": 725,
+      "targetPitch": 63
+    },
+    {
+      "startTime": 106812,
+      "duration": 1033,
+      "targetPitch": 54
+    },
+    {
+      "startTime": 109393,
+      "duration": 1739,
+      "targetPitch": 61
+    },
+    {
+      "startTime": 112150,
+      "duration": 685,
+      "targetPitch": 68
+    },
+    {
+      "startTime": 112831,
+      "duration": 1082,
+      "targetPitch": 73
+    },
+    {
+      "startTime": 114344,
+      "duration": 272,
+      "targetPitch": 75
+    },
+    {
+      "startTime": 114797,
+      "duration": 1120,
+      "targetPitch": 72
+    },
+    {
+      "startTime": 116092,
+      "duration": 212,
+      "targetPitch": 65
+    },
+    {
+      "startTime": 116310,
+      "duration": 196,
+      "targetPitch": 63
+    },
+    {
+      "startTime": 116562,
+      "duration": 1264,
+      "targetPitch": 65
+    },
+    {
+      "startTime": 117839,
+      "duration": 1264,
+      "targetPitch": 61
+    },
+    {
+      "startTime": 119149,
+      "duration": 435,
+      "targetPitch": 61
+    },
+    {
+      "startTime": 119793,
+      "duration": 284,
+      "targetPitch": 58
+    },
+    {
+      "startTime": 121324,
+      "duration": 248,
+      "targetPitch": 70
+    },
+    {
+      "startTime": 121759,
+      "duration": 868,
+      "targetPitch": 61
+    },
+    {
+      "startTime": 122612,
+      "duration": 922,
+      "targetPitch": 68
+    },
+    {
+      "startTime": 124132,
+      "duration": 870,
+      "targetPitch": 73
+    },
+    {
+      "startTime": 124993,
+      "duration": 475,
+      "targetPitch": 68
+    },
+    {
+      "startTime": 125676,
+      "duration": 1281,
+      "targetPitch": 85
+    },
+    {
+      "startTime": 126960,
+      "duration": 2931,
+      "targetPitch": 73
+    },
+    {
+      "startTime": 130228,
+      "duration": 732,
+      "targetPitch": 73
+    },
+    {
+      "startTime": 131080,
+      "duration": 797,
+      "targetPitch": 73
+    },
+    {
+      "startTime": 131931,
+      "duration": 194,
+      "targetPitch": 70
+    },
+    {
+      "startTime": 132158,
+      "duration": 572,
+      "targetPitch": 68
+    },
+    {
+      "startTime": 132841,
+      "duration": 701,
+      "targetPitch": 65
+    },
+    {
+      "startTime": 133696,
+      "duration": 168,
+      "targetPitch": 65
+    },
+    {
+      "startTime": 133904,
+      "duration": 409,
+      "targetPitch": 66
+    },
+    {
+      "startTime": 134344,
+      "duration": 353,
+      "targetPitch": 66
+    },
+    {
+      "startTime": 134757,
+      "duration": 330,
+      "targetPitch": 70
+    },
+    {
+      "startTime": 135194,
+      "duration": 154,
+      "targetPitch": 70
+    },
+    {
+      "startTime": 135652,
+      "duration": 1382,
+      "targetPitch": 73
+    },
+    {
+      "startTime": 137176,
+      "duration": 161,
+      "targetPitch": 68
+    },
+    {
+      "startTime": 137379,
+      "duration": 1752,
+      "targetPitch": 75
+    },
+    {
+      "startTime": 139149,
+      "duration": 1361,
+      "targetPitch": 68
+    },
+    {
+      "startTime": 140672,
+      "duration": 138,
+      "targetPitch": 65
+    },
+    {
+      "startTime": 140870,
+      "duration": 1082,
+      "targetPitch": 70
+    },
+    {
+      "startTime": 141956,
+      "duration": 611,
+      "targetPitch": 60
+    },
+    {
+      "startTime": 142600,
+      "duration": 911,
+      "targetPitch": 63
+    },
+    {
+      "startTime": 143701,
+      "duration": 402,
+      "targetPitch": 63
+    },
+    {
+      "startTime": 144351,
+      "duration": 694,
+      "targetPitch": 66
+    },
+    {
+      "startTime": 145196,
+      "duration": 424,
+      "targetPitch": 60
+    },
+    {
+      "startTime": 145636,
+      "duration": 411,
+      "targetPitch": 63
+    },
+    {
+      "startTime": 146083,
+      "duration": 507,
+      "targetPitch": 61
+    },
+    {
+      "startTime": 146739,
+      "duration": 987,
+      "targetPitch": 61
+    },
+    {
+      "startTime": 147826,
+      "duration": 621,
+      "targetPitch": 65
+    },
+    {
+      "startTime": 148478,
+      "duration": 1000,
+      "targetPitch": 63
+    },
+    {
+      "startTime": 149560,
+      "duration": 1047,
+      "targetPitch": 61
+    },
+    {
+      "startTime": 151313,
+      "duration": 371,
+      "targetPitch": 61
+    },
+    {
+      "startTime": 151748,
+      "duration": 130,
+      "targetPitch": 60
+    },
+    {
+      "startTime": 151971,
+      "duration": 402,
+      "targetPitch": 61
+    },
+    {
+      "startTime": 152379,
+      "duration": 435,
+      "targetPitch": 63
+    },
+    {
+      "startTime": 153062,
+      "duration": 1361,
+      "targetPitch": 68
+    },
+    {
+      "startTime": 154585,
+      "duration": 138,
+      "targetPitch": 65
+    },
+    {
+      "startTime": 154783,
+      "duration": 1082,
+      "targetPitch": 70
+    },
+    {
+      "startTime": 155870,
+      "duration": 611,
+      "targetPitch": 60
+    },
+    {
+      "startTime": 156513,
+      "duration": 911,
+      "targetPitch": 63
+    },
+    {
+      "startTime": 157614,
+      "duration": 402,
+      "targetPitch": 63
+    },
+    {
+      "startTime": 158264,
+      "duration": 694,
+      "targetPitch": 66
+    },
+    {
+      "startTime": 159109,
+      "duration": 424,
+      "targetPitch": 60
+    },
+    {
+      "startTime": 159549,
+      "duration": 411,
+      "targetPitch": 63
+    },
+    {
+      "startTime": 159996,
+      "duration": 507,
+      "targetPitch": 61
+    },
+    {
+      "startTime": 160652,
+      "duration": 987,
+      "targetPitch": 61
+    },
+    {
+      "startTime": 161739,
+      "duration": 621,
+      "targetPitch": 65
+    },
+    {
+      "startTime": 162391,
+      "duration": 1000,
+      "targetPitch": 63
+    },
+    {
+      "startTime": 163456,
+      "duration": 1743,
+      "targetPitch": 54
+    },
+    {
+      "startTime": 165217,
+      "duration": 567,
+      "targetPitch": 69
+    },
+    {
+      "startTime": 165875,
+      "duration": 1047,
+      "targetPitch": 69
+    },
+    {
+      "startTime": 166975,
+      "duration": 1361,
+      "targetPitch": 69
+    },
+    {
+      "startTime": 168498,
+      "duration": 138,
+      "targetPitch": 66
+    },
+    {
+      "startTime": 168696,
+      "duration": 1082,
+      "targetPitch": 71
+    },
+    {
+      "startTime": 169783,
+      "duration": 611,
+      "targetPitch": 61
+    },
+    {
+      "startTime": 170426,
+      "duration": 911,
+      "targetPitch": 64
+    },
+    {
+      "startTime": 171527,
+      "duration": 402,
+      "targetPitch": 64
+    },
+    {
+      "startTime": 172177,
+      "duration": 694,
+      "targetPitch": 67
+    },
+    {
+      "startTime": 173022,
+      "duration": 424,
+      "targetPitch": 61
+    },
+    {
+      "startTime": 173462,
+      "duration": 411,
+      "targetPitch": 64
+    },
+    {
+      "startTime": 173909,
+      "duration": 507,
+      "targetPitch": 62
+    },
+    {
+      "startTime": 174565,
+      "duration": 987,
+      "targetPitch": 62
+    },
+    {
+      "startTime": 175652,
+      "duration": 621,
+      "targetPitch": 66
+    },
+    {
+      "startTime": 176304,
+      "duration": 1000,
+      "targetPitch": 64
+    },
+    {
+      "startTime": 177386,
+      "duration": 1047,
+      "targetPitch": 62
+    },
+    {
+      "startTime": 179139,
+      "duration": 371,
+      "targetPitch": 62
+    },
+    {
+      "startTime": 179574,
+      "duration": 130,
+      "targetPitch": 61
+    },
+    {
+      "startTime": 179797,
+      "duration": 402,
+      "targetPitch": 62
+    },
+    {
+      "startTime": 180205,
+      "duration": 435,
+      "targetPitch": 64
+    },
+    {
+      "startTime": 194801,
+      "duration": 1361,
+      "targetPitch": 69
+    },
+    {
+      "startTime": 196324,
+      "duration": 138,
+      "targetPitch": 66
+    },
+    {
+      "startTime": 196522,
+      "duration": 1082,
+      "targetPitch": 71
+    },
+    {
+      "startTime": 197609,
+      "duration": 611,
+      "targetPitch": 61
+    },
+    {
+      "startTime": 198252,
+      "duration": 911,
+      "targetPitch": 64
+    },
+    {
+      "startTime": 199353,
+      "duration": 402,
+      "targetPitch": 64
+    },
+    {
+      "startTime": 200004,
+      "duration": 694,
+      "targetPitch": 67
+    },
+    {
+      "startTime": 200848,
+      "duration": 424,
+      "targetPitch": 61
+    },
+    {
+      "startTime": 201288,
+      "duration": 411,
+      "targetPitch": 64
+    },
+    {
+      "startTime": 201735,
+      "duration": 507,
+      "targetPitch": 62
+    },
+    {
+      "startTime": 202391,
+      "duration": 987,
+      "targetPitch": 62
+    },
+    {
+      "startTime": 203478,
+      "duration": 621,
+      "targetPitch": 66
+    },
+    {
+      "startTime": 204130,
+      "duration": 1000,
+      "targetPitch": 64
+    },
+    {
+      "startTime": 205212,
+      "duration": 1047,
+      "targetPitch": 62
+    },
+    {
+      "startTime": 206966,
+      "duration": 371,
+      "targetPitch": 62
+    },
+    {
+      "startTime": 207400,
+      "duration": 130,
+      "targetPitch": 61
+    },
+    {
+      "startTime": 207623,
+      "duration": 402,
+      "targetPitch": 62
+    },
+    {
+      "startTime": 208031,
+      "duration": 435,
+      "targetPitch": 64
+    },
+    {
+      "startTime": 208714,
+      "duration": 1361,
+      "targetPitch": 69
+    },
+    {
+      "startTime": 210237,
+      "duration": 138,
+      "targetPitch": 66
+    },
+    {
+      "startTime": 210435,
+      "duration": 1082,
+      "targetPitch": 71
+    },
+    {
+      "startTime": 211522,
+      "duration": 611,
+      "targetPitch": 61
+    },
+    {
+      "startTime": 212165,
+      "duration": 911,
+      "targetPitch": 64
+    },
+    {
+      "startTime": 213266,
+      "duration": 402,
+      "targetPitch": 64
+    },
+    {
+      "startTime": 213917,
+      "duration": 694,
+      "targetPitch": 67
+    },
+    {
+      "startTime": 214761,
+      "duration": 424,
+      "targetPitch": 61
+    },
+    {
+      "startTime": 215201,
+      "duration": 411,
+      "targetPitch": 64
+    },
+    {
+      "startTime": 215648,
+      "duration": 507,
+      "targetPitch": 62
+    },
+    {
+      "startTime": 216304,
+      "duration": 987,
+      "targetPitch": 62
+    },
+    {
+      "startTime": 217391,
+      "duration": 621,
+      "targetPitch": 66
+    },
+    {
+      "startTime": 218043,
+      "duration": 1000,
+      "targetPitch": 64
+    },
+    {
+      "startTime": 219109,
+      "duration": 1743,
+      "targetPitch": 55
+    },
+    {
+      "startTime": 220917,
+      "duration": 1685,
+      "targetPitch": 57
+    },
+    {
+      "startTime": 222627,
+      "duration": 1361,
+      "targetPitch": 69
+    },
+    {
+      "startTime": 224150,
+      "duration": 138,
+      "targetPitch": 66
+    },
+    {
+      "startTime": 224348,
+      "duration": 1082,
+      "targetPitch": 71
+    },
+    {
+      "startTime": 225435,
+      "duration": 611,
+      "targetPitch": 61
+    },
+    {
+      "startTime": 226078,
+      "duration": 911,
+      "targetPitch": 64
+    },
+    {
+      "startTime": 227179,
+      "duration": 402,
+      "targetPitch": 64
+    },
+    {
+      "startTime": 227830,
+      "duration": 694,
+      "targetPitch": 67
+    },
+    {
+      "startTime": 228674,
+      "duration": 424,
+      "targetPitch": 61
+    },
+    {
+      "startTime": 229114,
+      "duration": 411,
+      "targetPitch": 64
+    },
+    {
+      "startTime": 229562,
+      "duration": 507,
+      "targetPitch": 62
+    },
+    {
+      "startTime": 230217,
+      "duration": 987,
+      "targetPitch": 62
+    },
+    {
+      "startTime": 231304,
+      "duration": 621,
+      "targetPitch": 66
+    },
+    {
+      "startTime": 231956,
+      "duration": 1000,
+      "targetPitch": 64
+    },
+    {
+      "startTime": 233038,
+      "duration": 1047,
+      "targetPitch": 62
+    },
+    {
+      "startTime": 234792,
+      "duration": 371,
+      "targetPitch": 62
+    },
+    {
+      "startTime": 235226,
+      "duration": 130,
+      "targetPitch": 61
+    },
+    {
+      "startTime": 235449,
+      "duration": 402,
+      "targetPitch": 62
+    },
+    {
+      "startTime": 235857,
+      "duration": 435,
+      "targetPitch": 64
+    }
+  ]
+}

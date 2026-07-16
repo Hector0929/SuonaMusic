@@ -1,0 +1,255 @@
+{
+  "id": "happy-birthday",
+  "title": "生日快樂",
+  "artist": "傳統兒歌",
+  "audioSrc": "/songs/happy-birthday.mp3",
+  "bpm": 92,
+  "difficulty": 4,
+  "notes": [
+    {
+      "startTime": 6522,
+      "duration": 272,
+      "targetPitch": 63
+    },
+    {
+      "startTime": 6956,
+      "duration": 129,
+      "targetPitch": 63
+    },
+    {
+      "startTime": 7181,
+      "duration": 591,
+      "targetPitch": 65
+    },
+    {
+      "startTime": 7826,
+      "duration": 577,
+      "targetPitch": 63
+    },
+    {
+      "startTime": 8485,
+      "duration": 632,
+      "targetPitch": 68
+    },
+    {
+      "startTime": 9130,
+      "duration": 754,
+      "targetPitch": 61
+    },
+    {
+      "startTime": 10435,
+      "duration": 279,
+      "targetPitch": 63
+    },
+    {
+      "startTime": 10870,
+      "duration": 136,
+      "targetPitch": 63
+    },
+    {
+      "startTime": 11087,
+      "duration": 516,
+      "targetPitch": 61
+    },
+    {
+      "startTime": 11739,
+      "duration": 543,
+      "targetPitch": 63
+    },
+    {
+      "startTime": 12391,
+      "duration": 543,
+      "targetPitch": 61
+    },
+    {
+      "startTime": 13050,
+      "duration": 965,
+      "targetPitch": 68
+    },
+    {
+      "startTime": 14348,
+      "duration": 292,
+      "targetPitch": 63
+    },
+    {
+      "startTime": 14783,
+      "duration": 177,
+      "targetPitch": 63
+    },
+    {
+      "startTime": 15007,
+      "duration": 537,
+      "targetPitch": 75
+    },
+    {
+      "startTime": 15652,
+      "duration": 605,
+      "targetPitch": 72
+    },
+    {
+      "startTime": 16304,
+      "duration": 353,
+      "targetPitch": 68
+    },
+    {
+      "startTime": 16739,
+      "duration": 190,
+      "targetPitch": 68
+    },
+    {
+      "startTime": 16963,
+      "duration": 679,
+      "targetPitch": 67
+    },
+    {
+      "startTime": 18261,
+      "duration": 374,
+      "targetPitch": 73
+    },
+    {
+      "startTime": 18696,
+      "duration": 149,
+      "targetPitch": 73
+    },
+    {
+      "startTime": 18913,
+      "duration": 666,
+      "targetPitch": 72
+    },
+    {
+      "startTime": 19565,
+      "duration": 543,
+      "targetPitch": 68
+    },
+    {
+      "startTime": 20217,
+      "duration": 577,
+      "targetPitch": 70
+    },
+    {
+      "startTime": 20876,
+      "duration": 768,
+      "targetPitch": 68
+    },
+    {
+      "startTime": 22174,
+      "duration": 306,
+      "targetPitch": 63
+    },
+    {
+      "startTime": 22609,
+      "duration": 143,
+      "targetPitch": 63
+    },
+    {
+      "startTime": 22826,
+      "duration": 510,
+      "targetPitch": 60
+    },
+    {
+      "startTime": 23478,
+      "duration": 530,
+      "targetPitch": 63
+    },
+    {
+      "startTime": 24130,
+      "duration": 564,
+      "targetPitch": 68
+    },
+    {
+      "startTime": 24789,
+      "duration": 836,
+      "targetPitch": 67
+    },
+    {
+      "startTime": 26087,
+      "duration": 279,
+      "targetPitch": 63
+    },
+    {
+      "startTime": 26522,
+      "duration": 143,
+      "targetPitch": 63
+    },
+    {
+      "startTime": 26746,
+      "duration": 625,
+      "targetPitch": 65
+    },
+    {
+      "startTime": 27391,
+      "duration": 516,
+      "targetPitch": 63
+    },
+    {
+      "startTime": 28043,
+      "duration": 530,
+      "targetPitch": 70
+    },
+    {
+      "startTime": 28695,
+      "duration": 849,
+      "targetPitch": 60
+    },
+    {
+      "startTime": 30000,
+      "duration": 306,
+      "targetPitch": 63
+    },
+    {
+      "startTime": 30435,
+      "duration": 190,
+      "targetPitch": 63
+    },
+    {
+      "startTime": 30652,
+      "duration": 557,
+      "targetPitch": 72
+    },
+    {
+      "startTime": 31304,
+      "duration": 611,
+      "targetPitch": 72
+    },
+    {
+      "startTime": 31956,
+      "duration": 319,
+      "targetPitch": 68
+    },
+    {
+      "startTime": 32391,
+      "duration": 177,
+      "targetPitch": 68
+    },
+    {
+      "startTime": 32615,
+      "duration": 686,
+      "targetPitch": 67
+    },
+    {
+      "startTime": 33913,
+      "duration": 326,
+      "targetPitch": 73
+    },
+    {
+      "startTime": 34348,
+      "duration": 156,
+      "targetPitch": 73
+    },
+    {
+      "startTime": 34572,
+      "duration": 693,
+      "targetPitch": 72
+    },
+    {
+      "startTime": 35869,
+      "duration": 557,
+      "targetPitch": 70
+    },
+    {
+      "startTime": 36522,
+      "duration": 2113,
+      "targetPitch": 60
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "demo",
+  "title": "示範旋律（歡樂頌開頭）",
+  "artist": "Ludwig van Beethoven（改編示範譜面）",
+  "audioSrc": "/songs/demo.mp3",
+  "bpm": 100,
+  "difficulty": 1,
+  "notes": [
+    { "startTime": 600, "duration": 550, "targetPitch": 64, "lyric": "咪" },
+    { "startTime": 1200, "duration": 550, "targetPitch": 64, "lyric": "咪" },
+    { "startTime": 1800, "duration": 550, "targetPitch": 65, "lyric": "發" },
+    { "startTime": 2400, "duration": 550, "targetPitch": 67, "lyric": "唆" },
+    { "startTime": 3000, "duration": 550, "targetPitch": 67, "lyric": "唆" },
+    { "startTime": 3600, "duration": 550, "targetPitch": 65, "lyric": "發" },
+    { "startTime": 4200, "duration": 550, "targetPitch": 64, "lyric": "咪" },
+    { "startTime": 4800, "duration": 900, "targetPitch": 62, "lyric": "瑞" }
+  ]
+}

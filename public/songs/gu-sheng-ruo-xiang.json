@@ -1,0 +1,540 @@
+{
+  "id": "gu-sheng-ruo-xiang",
+  "title": "鼓聲若響",
+  "artist": "傳統台語歌謠",
+  "audioSrc": "/songs/gu-sheng-ruo-xiang.mp3",
+  "bpm": 122,
+  "difficulty": 1,
+  "notes": [
+    {
+      "startTime": 35656,
+      "duration": 242,
+      "targetPitch": 52
+    },
+    {
+      "startTime": 35902,
+      "duration": 242,
+      "targetPitch": 51
+    },
+    {
+      "startTime": 36148,
+      "duration": 242,
+      "targetPitch": 52
+    },
+    {
+      "startTime": 36393,
+      "duration": 242,
+      "targetPitch": 53
+    },
+    {
+      "startTime": 36639,
+      "duration": 488,
+      "targetPitch": 52
+    },
+    {
+      "startTime": 37131,
+      "duration": 119,
+      "targetPitch": 50
+    },
+    {
+      "startTime": 37254,
+      "duration": 119,
+      "targetPitch": 48
+    },
+    {
+      "startTime": 37377,
+      "duration": 242,
+      "targetPitch": 52
+    },
+    {
+      "startTime": 37623,
+      "duration": 119,
+      "targetPitch": 55
+    },
+    {
+      "startTime": 37746,
+      "duration": 1963,
+      "targetPitch": 52
+    },
+    {
+      "startTime": 39836,
+      "duration": 242,
+      "targetPitch": 51
+    },
+    {
+      "startTime": 40082,
+      "duration": 242,
+      "targetPitch": 52
+    },
+    {
+      "startTime": 40328,
+      "duration": 242,
+      "targetPitch": 53
+    },
+    {
+      "startTime": 40574,
+      "duration": 488,
+      "targetPitch": 52
+    },
+    {
+      "startTime": 41066,
+      "duration": 119,
+      "targetPitch": 50
+    },
+    {
+      "startTime": 41189,
+      "duration": 119,
+      "targetPitch": 48
+    },
+    {
+      "startTime": 41311,
+      "duration": 242,
+      "targetPitch": 52
+    },
+    {
+      "startTime": 41557,
+      "duration": 1963,
+      "targetPitch": 47
+    },
+    {
+      "startTime": 43525,
+      "duration": 242,
+      "targetPitch": 50
+    },
+    {
+      "startTime": 43770,
+      "duration": 242,
+      "targetPitch": 49
+    },
+    {
+      "startTime": 44016,
+      "duration": 242,
+      "targetPitch": 50
+    },
+    {
+      "startTime": 44262,
+      "duration": 242,
+      "targetPitch": 52
+    },
+    {
+      "startTime": 44508,
+      "duration": 980,
+      "targetPitch": 50
+    },
+    {
+      "startTime": 45492,
+      "duration": 242,
+      "targetPitch": 50
+    },
+    {
+      "startTime": 45738,
+      "duration": 242,
+      "targetPitch": 49
+    },
+    {
+      "startTime": 45984,
+      "duration": 242,
+      "targetPitch": 50
+    },
+    {
+      "startTime": 46229,
+      "duration": 242,
+      "targetPitch": 52
+    },
+    {
+      "startTime": 46475,
+      "duration": 980,
+      "targetPitch": 50
+    },
+    {
+      "startTime": 47459,
+      "duration": 242,
+      "targetPitch": 50
+    },
+    {
+      "startTime": 47705,
+      "duration": 242,
+      "targetPitch": 49
+    },
+    {
+      "startTime": 47951,
+      "duration": 242,
+      "targetPitch": 50
+    },
+    {
+      "startTime": 48197,
+      "duration": 242,
+      "targetPitch": 52
+    },
+    {
+      "startTime": 48443,
+      "duration": 488,
+      "targetPitch": 50
+    },
+    {
+      "startTime": 48934,
+      "duration": 119,
+      "targetPitch": 48
+    },
+    {
+      "startTime": 49057,
+      "duration": 119,
+      "targetPitch": 47
+    },
+    {
+      "startTime": 49180,
+      "duration": 119,
+      "targetPitch": 48
+    },
+    {
+      "startTime": 49303,
+      "duration": 119,
+      "targetPitch": 47
+    },
+    {
+      "startTime": 49426,
+      "duration": 1963,
+      "targetPitch": 45
+    },
+    {
+      "startTime": 114836,
+      "duration": 242,
+      "targetPitch": 57
+    },
+    {
+      "startTime": 115082,
+      "duration": 488,
+      "targetPitch": 59
+    },
+    {
+      "startTime": 115574,
+      "duration": 488,
+      "targetPitch": 57
+    },
+    {
+      "startTime": 116066,
+      "duration": 488,
+      "targetPitch": 60
+    },
+    {
+      "startTime": 116803,
+      "duration": 980,
+      "targetPitch": 60
+    },
+    {
+      "startTime": 118279,
+      "duration": 242,
+      "targetPitch": 60
+    },
+    {
+      "startTime": 118525,
+      "duration": 242,
+      "targetPitch": 60
+    },
+    {
+      "startTime": 118770,
+      "duration": 488,
+      "targetPitch": 60
+    },
+    {
+      "startTime": 119262,
+      "duration": 488,
+      "targetPitch": 59
+    },
+    {
+      "startTime": 119754,
+      "duration": 242,
+      "targetPitch": 57
+    },
+    {
+      "startTime": 120000,
+      "duration": 488,
+      "targetPitch": 60
+    },
+    {
+      "startTime": 120738,
+      "duration": 980,
+      "targetPitch": 52
+    },
+    {
+      "startTime": 122213,
+      "duration": 242,
+      "targetPitch": 60
+    },
+    {
+      "startTime": 122459,
+      "duration": 242,
+      "targetPitch": 60
+    },
+    {
+      "startTime": 122705,
+      "duration": 242,
+      "targetPitch": 60
+    },
+    {
+      "startTime": 122951,
+      "duration": 242,
+      "targetPitch": 60
+    },
+    {
+      "startTime": 123197,
+      "duration": 242,
+      "targetPitch": 60
+    },
+    {
+      "startTime": 123443,
+      "duration": 242,
+      "targetPitch": 59
+    },
+    {
+      "startTime": 123688,
+      "duration": 242,
+      "targetPitch": 57
+    },
+    {
+      "startTime": 123934,
+      "duration": 242,
+      "targetPitch": 59
+    },
+    {
+      "startTime": 124180,
+      "duration": 119,
+      "targetPitch": 57
+    },
+    {
+      "startTime": 124303,
+      "duration": 980,
+      "targetPitch": 59
+    },
+    {
+      "startTime": 126147,
+      "duration": 242,
+      "targetPitch": 59
+    },
+    {
+      "startTime": 126393,
+      "duration": 242,
+      "targetPitch": 58
+    },
+    {
+      "startTime": 126639,
+      "duration": 242,
+      "targetPitch": 59
+    },
+    {
+      "startTime": 126885,
+      "duration": 242,
+      "targetPitch": 60
+    },
+    {
+      "startTime": 127131,
+      "duration": 242,
+      "targetPitch": 59
+    },
+    {
+      "startTime": 127377,
+      "duration": 242,
+      "targetPitch": 57
+    },
+    {
+      "startTime": 127623,
+      "duration": 242,
+      "targetPitch": 55
+    },
+    {
+      "startTime": 127869,
+      "duration": 242,
+      "targetPitch": 59
+    },
+    {
+      "startTime": 128115,
+      "duration": 980,
+      "targetPitch": 57
+    },
+    {
+      "startTime": 193279,
+      "duration": 488,
+      "targetPitch": 57
+    },
+    {
+      "startTime": 193770,
+      "duration": 488,
+      "targetPitch": 59
+    },
+    {
+      "startTime": 194262,
+      "duration": 488,
+      "targetPitch": 57
+    },
+    {
+      "startTime": 194754,
+      "duration": 488,
+      "targetPitch": 60
+    },
+    {
+      "startTime": 195492,
+      "duration": 980,
+      "targetPitch": 60
+    },
+    {
+      "startTime": 196967,
+      "duration": 242,
+      "targetPitch": 60
+    },
+    {
+      "startTime": 197213,
+      "duration": 242,
+      "targetPitch": 60
+    },
+    {
+      "startTime": 197459,
+      "duration": 488,
+      "targetPitch": 60
+    },
+    {
+      "startTime": 197951,
+      "duration": 488,
+      "targetPitch": 59
+    },
+    {
+      "startTime": 198443,
+      "duration": 242,
+      "targetPitch": 57
+    },
+    {
+      "startTime": 198688,
+      "duration": 119,
+      "targetPitch": 59
+    },
+    {
+      "startTime": 198811,
+      "duration": 119,
+      "targetPitch": 60
+    },
+    {
+      "startTime": 198934,
+      "duration": 119,
+      "targetPitch": 59
+    },
+    {
+      "startTime": 199057,
+      "duration": 119,
+      "targetPitch": 57
+    },
+    {
+      "startTime": 199180,
+      "duration": 488,
+      "targetPitch": 52
+    },
+    {
+      "startTime": 200902,
+      "duration": 242,
+      "targetPitch": 60
+    },
+    {
+      "startTime": 201147,
+      "duration": 242,
+      "targetPitch": 60
+    },
+    {
+      "startTime": 201393,
+      "duration": 242,
+      "targetPitch": 60
+    },
+    {
+      "startTime": 201639,
+      "duration": 488,
+      "targetPitch": 60
+    },
+    {
+      "startTime": 202131,
+      "duration": 242,
+      "targetPitch": 59
+    },
+    {
+      "startTime": 202377,
+      "duration": 119,
+      "targetPitch": 59
+    },
+    {
+      "startTime": 202500,
+      "duration": 119,
+      "targetPitch": 60
+    },
+    {
+      "startTime": 202623,
+      "duration": 119,
+      "targetPitch": 59
+    },
+    {
+      "startTime": 202746,
+      "duration": 119,
+      "targetPitch": 57
+    },
+    {
+      "startTime": 202869,
+      "duration": 1963,
+      "targetPitch": 59
+    },
+    {
+      "startTime": 204979,
+      "duration": 98,
+      "targetPitch": 59
+    },
+    {
+      "startTime": 205147,
+      "duration": 123,
+      "targetPitch": 59
+    },
+    {
+      "startTime": 205373,
+      "duration": 102,
+      "targetPitch": 59
+    },
+    {
+      "startTime": 205565,
+      "duration": 443,
+      "targetPitch": 59
+    },
+    {
+      "startTime": 206029,
+      "duration": 6918,
+      "targetPitch": 64
+    },
+    {
+      "startTime": 212951,
+      "duration": 242,
+      "targetPitch": 59
+    },
+    {
+      "startTime": 213197,
+      "duration": 242,
+      "targetPitch": 59
+    },
+    {
+      "startTime": 213443,
+      "duration": 242,
+      "targetPitch": 60
+    },
+    {
+      "startTime": 213688,
+      "duration": 242,
+      "targetPitch": 59
+    },
+    {
+      "startTime": 213934,
+      "duration": 242,
+      "targetPitch": 57
+    },
+    {
+      "startTime": 214180,
+      "duration": 242,
+      "targetPitch": 56
+    },
+    {
+      "startTime": 214426,
+      "duration": 5393,
+      "targetPitch": 57
+    }
+  ]
+}

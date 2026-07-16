@@ -1,0 +1,220 @@
+{
+  "id": "twinkle-twinkle",
+  "title": "小星星",
+  "artist": "傳統兒歌",
+  "audioSrc": "/songs/twinkle-twinkle.mp3",
+  "bpm": 95,
+  "difficulty": 4,
+  "notes": [
+    {
+      "startTime": 0,
+      "duration": 602,
+      "targetPitch": 60
+    },
+    {
+      "startTime": 632,
+      "duration": 602,
+      "targetPitch": 60
+    },
+    {
+      "startTime": 1263,
+      "duration": 602,
+      "targetPitch": 67
+    },
+    {
+      "startTime": 1895,
+      "duration": 602,
+      "targetPitch": 67
+    },
+    {
+      "startTime": 2526,
+      "duration": 602,
+      "targetPitch": 69
+    },
+    {
+      "startTime": 3158,
+      "duration": 602,
+      "targetPitch": 69
+    },
+    {
+      "startTime": 3789,
+      "duration": 1201,
+      "targetPitch": 67
+    },
+    {
+      "startTime": 5053,
+      "duration": 602,
+      "targetPitch": 65
+    },
+    {
+      "startTime": 5684,
+      "duration": 602,
+      "targetPitch": 65
+    },
+    {
+      "startTime": 6316,
+      "duration": 602,
+      "targetPitch": 64
+    },
+    {
+      "startTime": 6947,
+      "duration": 602,
+      "targetPitch": 64
+    },
+    {
+      "startTime": 7579,
+      "duration": 602,
+      "targetPitch": 62
+    },
+    {
+      "startTime": 8211,
+      "duration": 602,
+      "targetPitch": 62
+    },
+    {
+      "startTime": 8842,
+      "duration": 1201,
+      "targetPitch": 60
+    },
+    {
+      "startTime": 10105,
+      "duration": 602,
+      "targetPitch": 67
+    },
+    {
+      "startTime": 10737,
+      "duration": 602,
+      "targetPitch": 67
+    },
+    {
+      "startTime": 11368,
+      "duration": 602,
+      "targetPitch": 65
+    },
+    {
+      "startTime": 12000,
+      "duration": 602,
+      "targetPitch": 65
+    },
+    {
+      "startTime": 12632,
+      "duration": 602,
+      "targetPitch": 64
+    },
+    {
+      "startTime": 13263,
+      "duration": 602,
+      "targetPitch": 64
+    },
+    {
+      "startTime": 13895,
+      "duration": 1201,
+      "targetPitch": 62
+    },
+    {
+      "startTime": 15158,
+      "duration": 602,
+      "targetPitch": 67
+    },
+    {
+      "startTime": 15789,
+      "duration": 602,
+      "targetPitch": 67
+    },
+    {
+      "startTime": 16421,
+      "duration": 602,
+      "targetPitch": 65
+    },
+    {
+      "startTime": 17053,
+      "duration": 602,
+      "targetPitch": 65
+    },
+    {
+      "startTime": 17684,
+      "duration": 602,
+      "targetPitch": 64
+    },
+    {
+      "startTime": 18316,
+      "duration": 602,
+      "targetPitch": 64
+    },
+    {
+      "startTime": 18947,
+      "duration": 1201,
+      "targetPitch": 62
+    },
+    {
+      "startTime": 20210,
+      "duration": 602,
+      "targetPitch": 60
+    },
+    {
+      "startTime": 20842,
+      "duration": 602,
+      "targetPitch": 60
+    },
+    {
+      "startTime": 21474,
+      "duration": 602,
+      "targetPitch": 67
+    },
+    {
+      "startTime": 22105,
+      "duration": 602,
+      "targetPitch": 67
+    },
+    {
+      "startTime": 22737,
+      "duration": 602,
+      "targetPitch": 69
+    },
+    {
+      "startTime": 23368,
+      "duration": 602,
+      "targetPitch": 69
+    },
+    {
+      "startTime": 24000,
+      "duration": 1201,
+      "targetPitch": 67
+    },
+    {
+      "startTime": 25263,
+      "duration": 602,
+      "targetPitch": 65
+    },
+    {
+      "startTime": 25895,
+      "duration": 602,
+      "targetPitch": 65
+    },
+    {
+      "startTime": 26526,
+      "duration": 602,
+      "targetPitch": 64
+    },
+    {
+      "startTime": 27158,
+      "duration": 602,
+      "targetPitch": 64
+    },
+    {
+      "startTime": 27789,
+      "duration": 602,
+      "targetPitch": 62
+    },
+    {
+      "startTime": 28421,
+      "duration": 602,
+      "targetPitch": 62
+    },
+    {
+      "startTime": 29053,
+      "duration": 1201,
+      "targetPitch": 60
+    }
+  ]
+}

@@ -1,0 +1,380 @@
+{
+  "id": "frere-jacques",
+  "title": "兩隻老虎（Frère Jacques）",
+  "artist": "傳統兒歌",
+  "audioSrc": "/songs/frere-jacques.mp3",
+  "bpm": 115,
+  "difficulty": 6,
+  "notes": [
+    {
+      "startTime": 0,
+      "duration": 497,
+      "targetPitch": 65
+    },
+    {
+      "startTime": 522,
+      "duration": 497,
+      "targetPitch": 67
+    },
+    {
+      "startTime": 1043,
+      "duration": 497,
+      "targetPitch": 69
+    },
+    {
+      "startTime": 1565,
+      "duration": 497,
+      "targetPitch": 65
+    },
+    {
+      "startTime": 2087,
+      "duration": 497,
+      "targetPitch": 65
+    },
+    {
+      "startTime": 2609,
+      "duration": 497,
+      "targetPitch": 67
+    },
+    {
+      "startTime": 3130,
+      "duration": 497,
+      "targetPitch": 69
+    },
+    {
+      "startTime": 3652,
+      "duration": 497,
+      "targetPitch": 65
+    },
+    {
+      "startTime": 4174,
+      "duration": 497,
+      "targetPitch": 69
+    },
+    {
+      "startTime": 4696,
+      "duration": 497,
+      "targetPitch": 70
+    },
+    {
+      "startTime": 5217,
+      "duration": 993,
+      "targetPitch": 72
+    },
+    {
+      "startTime": 6261,
+      "duration": 497,
+      "targetPitch": 69
+    },
+    {
+      "startTime": 6783,
+      "duration": 497,
+      "targetPitch": 70
+    },
+    {
+      "startTime": 7304,
+      "duration": 993,
+      "targetPitch": 72
+    },
+    {
+      "startTime": 8348,
+      "duration": 249,
+      "targetPitch": 72
+    },
+    {
+      "startTime": 8609,
+      "duration": 249,
+      "targetPitch": 74
+    },
+    {
+      "startTime": 8870,
+      "duration": 249,
+      "targetPitch": 72
+    },
+    {
+      "startTime": 9130,
+      "duration": 249,
+      "targetPitch": 70
+    },
+    {
+      "startTime": 9391,
+      "duration": 497,
+      "targetPitch": 69
+    },
+    {
+      "startTime": 9913,
+      "duration": 497,
+      "targetPitch": 65
+    },
+    {
+      "startTime": 10435,
+      "duration": 249,
+      "targetPitch": 72
+    },
+    {
+      "startTime": 10696,
+      "duration": 249,
+      "targetPitch": 74
+    },
+    {
+      "startTime": 10956,
+      "duration": 249,
+      "targetPitch": 72
+    },
+    {
+      "startTime": 11217,
+      "duration": 249,
+      "targetPitch": 70
+    },
+    {
+      "startTime": 11478,
+      "duration": 497,
+      "targetPitch": 69
+    },
+    {
+      "startTime": 12000,
+      "duration": 497,
+      "targetPitch": 65
+    },
+    {
+      "startTime": 12522,
+      "duration": 497,
+      "targetPitch": 67
+    },
+    {
+      "startTime": 13043,
+      "duration": 249,
+      "targetPitch": 60
+    },
+    {
+      "startTime": 13304,
+      "duration": 249,
+      "targetPitch": 58
+    },
+    {
+      "startTime": 13565,
+      "duration": 993,
+      "targetPitch": 65
+    },
+    {
+      "startTime": 14609,
+      "duration": 497,
+      "targetPitch": 67
+    },
+    {
+      "startTime": 15130,
+      "duration": 249,
+      "targetPitch": 60
+    },
+    {
+      "startTime": 15391,
+      "duration": 249,
+      "targetPitch": 58
+    },
+    {
+      "startTime": 15652,
+      "duration": 993,
+      "targetPitch": 65
+    },
+    {
+      "startTime": 16696,
+      "duration": 497,
+      "targetPitch": 65
+    },
+    {
+      "startTime": 17217,
+      "duration": 497,
+      "targetPitch": 67
+    },
+    {
+      "startTime": 17739,
+      "duration": 497,
+      "targetPitch": 69
+    },
+    {
+      "startTime": 18261,
+      "duration": 497,
+      "targetPitch": 65
+    },
+    {
+      "startTime": 18783,
+      "duration": 497,
+      "targetPitch": 65
+    },
+    {
+      "startTime": 19304,
+      "duration": 497,
+      "targetPitch": 67
+    },
+    {
+      "startTime": 19826,
+      "duration": 497,
+      "targetPitch": 69
+    },
+    {
+      "startTime": 20348,
+      "duration": 497,
+      "targetPitch": 65
+    },
+    {
+      "startTime": 20870,
+      "duration": 497,
+      "targetPitch": 69
+    },
+    {
+      "startTime": 21391,
+      "duration": 497,
+      "targetPitch": 70
+    },
+    {
+      "startTime": 21913,
+      "duration": 993,
+      "targetPitch": 72
+    },
+    {
+      "startTime": 22956,
+      "duration": 497,
+      "targetPitch": 69
+    },
+    {
+      "startTime": 23478,
+      "duration": 497,
+      "targetPitch": 70
+    },
+    {
+      "startTime": 24000,
+      "duration": 993,
+      "targetPitch": 72
+    },
+    {
+      "startTime": 25043,
+      "duration": 249,
+      "targetPitch": 72
+    },
+    {
+      "startTime": 25304,
+      "duration": 249,
+      "targetPitch": 74
+    },
+    {
+      "startTime": 25565,
+      "duration": 249,
+      "targetPitch": 72
+    },
+    {
+      "startTime": 25826,
+      "duration": 249,
+      "targetPitch": 70
+    },
+    {
+      "startTime": 26087,
+      "duration": 497,
+      "targetPitch": 69
+    },
+    {
+      "startTime": 26609,
+      "duration": 497,
+      "targetPitch": 65
+    },
+    {
+      "startTime": 27130,
+      "duration": 249,
+      "targetPitch": 72
+    },
+    {
+      "startTime": 27391,
+      "duration": 249,
+      "targetPitch": 74
+    },
+    {
+      "startTime": 27652,
+      "duration": 249,
+      "targetPitch": 72
+    },
+    {
+      "startTime": 27913,
+      "duration": 249,
+      "targetPitch": 70
+    },
+    {
+      "startTime": 28174,
+      "duration": 497,
+      "targetPitch": 69
+    },
+    {
+      "startTime": 28696,
+      "duration": 497,
+      "targetPitch": 65
+    },
+    {
+      "startTime": 29217,
+      "duration": 497,
+      "targetPitch": 67
+    },
+    {
+      "startTime": 29739,
+      "duration": 249,
+      "targetPitch": 60
+    },
+    {
+      "startTime": 30000,
+      "duration": 249,
+      "targetPitch": 58
+    },
+    {
+      "startTime": 30261,
+      "duration": 993,
+      "targetPitch": 65
+    },
+    {
+      "startTime": 31304,
+      "duration": 497,
+      "targetPitch": 67
+    },
+    {
+      "startTime": 31826,
+      "duration": 249,
+      "targetPitch": 60
+    },
+    {
+      "startTime": 32087,
+      "duration": 249,
+      "targetPitch": 58
+    },
+    {
+      "startTime": 32348,
+      "duration": 993,
+      "targetPitch": 65
+    },
+    {
+      "startTime": 33391,
+      "duration": 520,
+      "targetPitch": 55
+    },
+    {
+      "startTime": 33937,
+      "duration": 520,
+      "targetPitch": 48
+    },
+    {
+      "startTime": 34482,
+      "duration": 1038,
+      "targetPitch": 53
+    },
+    {
+      "startTime": 35573,
+      "duration": 520,
+      "targetPitch": 55
+    },
+    {
+      "startTime": 36119,
+      "duration": 520,
+      "targetPitch": 48
+    },
+    {
+      "startTime": 36664,
+      "duration": 1038,
+      "targetPitch": 53
+    }
+  ]
+}
